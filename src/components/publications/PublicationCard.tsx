@@ -62,7 +62,12 @@ export default function PublicationCard({
                                     {author.name}
                                 </span>
                                 {author.isCoAuthor && (
-                                    <sup className={`ml-0 ${author.isHighlighted ? 'text-accent' : 'text-neutral-600 dark:text-neutral-400'}`}>*</sup>
+                                    <sup
+                                        className={`ml-0 ${author.isHighlighted ? 'text-accent' : 'text-neutral-600 dark:text-neutral-400'}`}
+                                        title={messages.publications.coFirstAuthor}
+                                    >
+                                        *
+                                    </sup>
                                 )}
                                 {author.isCorresponding && (
                                     <sup

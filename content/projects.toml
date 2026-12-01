@@ -3,6 +3,13 @@ title = "Open Source Projects"
 description = "Open-source projects I have led or contributed to."
 
 [[items]]
+title = "AI Safety Index (ASI) &nbsp;[[Website](https://www.inclusion-ai.org/venus-asi/)]"
+subtitle = "github.com/inclusionAI/venus-asi"
+date = "2026"
+content = "An interactive dashboard for comparing AI agent safety and task performance across benchmarks and seven evaluation dimensions."
+tags = ["Agent Safety", "Safety Evaluation", "Benchmark"]
+
+[[items]]
 title = "AgentAegis &nbsp;[[News](https://mp.weixin.qq.com/s/7fuQB5zJ_ll1jAIsf5JmKQ)]"
 subtitle = "github.com/antgroup/agent-aegis"
 date = "2026"

@@ -3,6 +3,13 @@ title = "开源项目"
 description = "我主导或参与的开源项目。"
 
 [[items]]
+title = "AI 安全指数（ASI） &nbsp;[[项目主页](https://www.inclusion-ai.org/venus-asi/)]"
+subtitle = "github.com/inclusionAI/venus-asi"
+date = "2026"
+content = "交互式评测平台，按不同基准和七个评测维度比较 AI 智能体的安全表现与任务能力。"
+tags = ["智能体安全", "安全评测", "基准"]
+
+[[items]]
 title = "AgentAegis &nbsp;[[报道](https://mp.weixin.qq.com/s/7fuQB5zJ_ll1jAIsf5JmKQ)]"
 subtitle = "github.com/antgroup/agent-aegis"
 date = "2026"

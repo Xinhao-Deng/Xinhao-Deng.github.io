@@ -1,6 +1,6 @@
 我是蚂蚁集团 AI 安全研究员、清华大学—蚂蚁集团联合博士后。2025 年 6 月获清华大学网络科学与网络空间研究院博士学位，导师为[李琦](https://www.insc.tsinghua.edu.cn/info/1157/2851.htm)教授，博士期间也有幸获得[吴建平](https://www.tsinghua.edu.cn/info/1166/93896.htm)教授、[徐恪](https://www.insc.tsinghua.edu.cn/info/1157/2467.htm)教授和[徐明伟](https://www.insc.tsinghua.edu.cn/info/1157/2465.htm)教授的指导。
 
-我的研究主要聚焦于大模型与智能体的安全与隐私。近年来，已在 IEEE S&P、ACM CCS、NDSS、USENIX Security 等安全领域国际顶级会议，以及 IEEE TIFS、IEEE/ACM ToN 等相关领域主要期刊发表论文 20 余篇。担任 USENIX Security、WWW、AAAI、EMNLP 等国际会议的程序委员会委员，并受邀担任 IEEE TIFS、IEEE TDSC、IEEE/ACM ToN 等期刊审稿人。
+我的研究主要聚焦于大模型与智能体的安全与隐私。近年来，已在 IEEE S&P、ACM CCS、NDSS、USENIX Security、AAAI、KDD、WWW、INFOCOM 等国际顶级会议，以及 IEEE TIFS、IEEE/ACM ToN 等主要期刊发表论文 20 余篇。担任 USENIX Security、ICLR、AAAI、WWW、EMNLP 等国际会议的程序委员会委员，并受邀担任 IEEE TIFS、IEEE TDSC、IEEE/ACM ToN 等期刊审稿人。
 
 曾参与国家自然科学基金重点项目、科技创新 2030—“新一代人工智能”重大项目，主持浙江省博士后择优资助项目（一等）。曾获中国电子学会科技进步一等奖、清华大学优秀博士学位论文、2026 年智博会前沿科技成果创新技术等多项奖励与荣誉。
 
