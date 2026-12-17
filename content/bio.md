@@ -4,4 +4,4 @@ My research focuses on the security and privacy of large language models and AI 
 
 I have been fortunate to receive several awards and honors, including the First Prize of the Science and Technology Progress Award from the Chinese Institute of Electronics, the Outstanding Doctoral Dissertation Award of Tsinghua University, and the 2026 World Intelligence Expo Frontier Science and Technology Achievement (Innovative Technology).
 
-> Recruitment & Collaboration. I am actively looking for research interns interested in LLM and agent security. I also welcome research collaborations on LLM security, agent security, and related topics.
+> Recruitment & Collaboration. We recruit research interns year-round in LLM safety alignment, AI agent security, and RSI safety. We welcome collaboration and discussion on LLM agent security, RSI, and related topics.
